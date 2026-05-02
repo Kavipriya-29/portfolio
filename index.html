@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavipriya Portfolio</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color:white;
+}
+
+/* Glass UI */
+.glass {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+/* Header */
+header {
+  text-align:center;
+  padding:80px 20px;
+}
+
+header h1 { font-size:3rem; }
+header span { color:#38bdf8; }
+
+/* Typing */
+.typing {
+  border-right:3px solid;
+  white-space:nowrap;
+  overflow:hidden;
+  width:fit-content;
+  margin:auto;
+  animation:typing 3s steps(30), blink .5s infinite alternate;
+}
+
+@keyframes typing { from{width:0;} }
+@keyframes blink { 50%{border-color:transparent;} }
+
+/* Button */
+.btn {
+  margin-top:15px;
+  padding:12px 25px;
+  background:linear-gradient(45deg,#38bdf8,#0ea5e9);
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  font-weight:bold;
+  color:black;
+  transition:0.3s;
+}
+
+.btn:hover { transform:scale(1.05); }
+
+/* Sections */
+section {
+  max-width:1000px;
+  margin:40px auto;
+  padding:20px;
+}
+
+h2 { text-align:center; margin-bottom:20px; }
+
+/* Grid */
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+/* Cards */
+.card { transition:0.3s; }
+.card:hover { transform:translateY(-10px) scale(1.03); }
+
+footer {
+  text-align:center;
+  padding:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hi, I'm <span>Kavipriya 👋</span></h1>
+  <p class="typing">AI & Data Science Student | Future AI Engineer</p>
+
+  <button class="btn" onclick="scrollToSection('projects')">View My Work</button>
+  <br>
+  <a href="KAVIPRIYA_RESUME.pdf" download>
+    <button class="btn">Download Resume 📄</button>
+  </a>
+</header>
+
+<section class="glass">
+  <h2>About Me</h2>
+  <p style="text-align:center; opacity:0.8;">
+    Passionate AI & Data Science student with strong skills in Full Stack Development and AI/ML.
+    I build real-world solutions like crop recommendation systems and event platforms.
+  </p>
+</section>
+
+<section class="glass">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="glass card">Python</div>
+    <div class="glass card">Java</div>
+    <div class="glass card">HTML</div>
+    <div class="glass card">CSS</div>
+    <div class="glass card">JavaScript</div>
+    <div class="glass card">MySQL</div>
+    <div class="glass card">AI/ML</div>
+    <div class="glass card">Git</div>
+  </div>
+</section>
+
+<section class="glass" id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="glass card">
+      <h3>Smart Crop AI</h3>
+      <p>AI-based crop recommendation system</p>
+    </div>
+
+    <div class="glass card">
+      <h3>EventEx</h3>
+      <p>Event management website</p>
+    </div>
+
+    <div class="glass card">
+      <h3>Aqua Reminder</h3>
+      <p>Smart hydration assistant</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="glass">
+  <h2>Certifications</h2>
+  <div class="grid">
+
+    <div class="glass card">
+      <h3>Azure Data Fundamentals (DP-900)</h3>
+      <p>Microsoft</p>
+    </div>
+
+    <div class="glass card">
+      <h3>Python Programming</h3>
+      <p>PrepInsta</p>
+    </div>
+
+    <div class="glass card">
+      <h3>Design Thinking Practitioner</h3>
+      <p>IBM</p>
+    </div>
+
+    <div class="glass card">
+      <h3>AI Fundamentals</h3>
+      <p>Great Learning</p>
+    </div>
+
+    <div class="glass card">
+      <h3>TCS iON Career Edge</h3>
+      <p>TCS</p>
+    </div>
+
+    <div class="glass card">
+      <h3>Introduction to Generative AI</h3>
+      <p>Google</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="glass">
+  <h2>Contact</h2>
+  <p style="text-align:center;">📧 kavipriya.t.ad.2023@snsce.ac.in</p>
+  <p style="text-align:center;">📱 +91 96888 94433</p>
+</section>
+
+<footer>
+  <p>© 2026 Kavipriya | Portfolio</p>
+</footer>
+
+<script>
+function scrollToSection(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
